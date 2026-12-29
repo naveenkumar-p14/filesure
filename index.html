@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FileSure | Company Verification</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            File<span>Sure</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#checker">CIN Checker</a>
+            <a href="#about">About</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="tag">SMART COMPANY IDENTIFICATION</span>
+
+            <h1>
+                Verify Company Details
+                <span>With Confidence</span>
+            </h1>
+
+            <p>
+                Check Indian Corporate Identification Numbers
+                (CIN) and LLP Identification Numbers (LLPIN)
+                quickly and easily.
+            </p>
+
+            <a href="#checker" class="hero-btn">
+                Start Checking →
+            </a>
+
+        </div>
+
+    </section>
+
+<!-- Checker Section -->
+<section class="checker-section" id="checker">
+    <div class="checker-card">
+        <div class="checker-body">
+
+            <!-- LEFT SIDE -->
+            <div class="checker-left">
+                <h2>Company Identification Checker</h2>
+                <p class="description">
+                    Enter your CIN or LLPIN number to check its format.
+                </p>
+
+                <div class="type-selection">
+                    <label>
+                        <input type="radio" name="idType" value="cin" checked>
+                        CIN
+                    </label>
+                    <label>
+                        <input type="radio" name="idType" value="llpin">
+                        LLPIN
+                    </label>
+                </div>
+
+                <label for="cin" class="input-label">
+                    Enter Identification Number
+                </label>
+                <input type="text" id="cin" placeholder="Enter your CIN number"
+                    maxlength="21" autocomplete="off">
+
+                <div class="input-meta">
+                    <button type="button" id="sampleBtn">Try a sample</button>
+                    <span id="counter">0 / 21</span>
+                </div>
+
+                <div id="breakdown" class="breakdown" aria-hidden="true"></div>
+
+                <div class="button-group">
+                    <button type="button" id="checkBtn">Verify Now</button>
+                    <button type="button" id="clearBtn">Clear</button>
+                </div>
+            </div>
+
+            <!-- RIGHT SIDE -->
+            <div id="result" class="result-box" aria-live="polite">
+                <h3>Verification Result</h3>
+                <p id="status">Your result will appear here.</p>
+
+                <div class="details">
+                    <p><strong>Type:</strong> <span id="company">-</span></p>
+                    <p><strong>Listed Status:</strong> <span id="listed">-</span></p>
+                    <p><strong>State:</strong> <span id="state">-</span></p>
+                    <p><strong>Incorporation Year:</strong> <span id="year">-</span></p>
+                    <p><strong>Company Type:</strong> <span id="type">-</span></p>
+                </div>
+
+                <small>
+                    Note: Format validation does not confirm
+                    official company registration.
+                </small>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- Features Section -->
+<section class="features">
+
+    <h2>Why Use FileSure?</h2>
+
+    <div class="feature-container">
+
+        <div class="feature-card">
+            <h3>01. Easy Checking</h3>
+            <p>Enter your identification number
+               and check its format easily.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>02. Quick Results</h3>
+            <p>Get instant format validation results.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>03. Clear Information</h3>
+            <p>Understand the state, year and
+               company type encoded in a CIN.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <h2>About FileSure</h2>
+
+        <p>
+            FileSure is a web-based project designed to
+            validate the format of Indian Company
+            Identification Numbers (CIN) and LLPIN.
+            It helps users understand the information
+            encoded in these identification numbers.
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>FileSure</h3>
+
+        <p>Smart Company Identification Checker</p>
+
+        <p>© 2026 FileSure. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
